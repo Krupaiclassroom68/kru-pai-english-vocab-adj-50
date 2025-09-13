@@ -1,0 +1,1 @@
+# kru-pai-english-vocab-adj-50
